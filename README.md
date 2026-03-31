@@ -89,6 +89,5 @@ C++ project solving the N-Queens problem.
 ---
 
 ## ⚡ About Me
-I enjoy programming and solving problems and I am always looking for opportunities to grow as a developer.
 
 I enjoy programming and solving problems and I am always looking for opportunities to grow as a developer.
